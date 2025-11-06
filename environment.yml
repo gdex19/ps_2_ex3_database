@@ -1,7 +1,9 @@
 name: nba
 channels:
   - defaults
+  - conda-forge
 dependencies:
+  - python=3.11
   - polars
   - pandas
   - duckdb
@@ -11,3 +13,5 @@ dependencies:
   - pre-commit
   - ipykernel
   - click
+  - statsmodels
+  - nba_api
